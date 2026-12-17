@@ -1,3 +1,12 @@
+// shim v2 - pengaturan layar HP + pengganti google.script.run
+// Memastikan halaman selalu pas selebar layar HP dan tidak zoom sendiri saat mengisi kolom,
+// walaupun file HTML-nya masih versi lama.
+(function () {
+  var c = 'width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, viewport-fit=cover';
+  var m = document.querySelector('meta[name=viewport]');
+  if (!m) { m = document.createElement('meta'); m.setAttribute('name', 'viewport'); document.head.appendChild(m); }
+  m.setAttribute('content', c);
+})();
 // Pengganti google.script.run: tampilan tetap memanggil nama fungsi yang sama,
 // tetapi sekarang dikirim ke Apps Script (doPost) lewat fetch.
 (function () {
