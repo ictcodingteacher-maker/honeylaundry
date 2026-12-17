@@ -3,7 +3,7 @@
 <head>
 <base target="_top">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F4F8FE">
 <title>Honey Laundry Kasir</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,12 +12,13 @@
 <style>
 :root{--az:#1D75D8;--az2:#EAF3FF;--az3:#4F9BEF;--pk:#FFDCE8;--pkd:#A82D60;--ink:#22324B;--mute:#66758D;--line:#E3ECF8;--ok:#0E8A6A;--bg:#F4F8FE;--shadow:0 8px 24px rgba(29,117,216,.08)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 body{margin:0;font:15px/1.5 Nunito,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(104px + env(safe-area-inset-bottom))}
-.app{max-width:520px;margin:0 auto}
+.app{max-width:520px;margin:0 auto;width:100%;overflow-x:clip}
 header{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 18px 10px;background:rgba(244,248,254,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-header img{height:42px;display:block}header b{font-size:18px;font-weight:800}
-header .me{margin-left:auto;font-size:12px}
+header img{height:42px;display:block;flex:none}header b{font-size:18px;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}header .btn{flex:none}
+header .me{margin-left:auto;font-size:12px;max-width:34vw;overflow:hidden;text-overflow:ellipsis}
 main{padding:6px 16px 20px}
 .view{display:none}.view.on{display:block}
 h2{font-size:23px;line-height:1.2;margin:10px 0 12px;font-weight:800}
